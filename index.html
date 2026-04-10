@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>2034 World Cup Stadiums</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0a0f1f;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+}
+
+.container {
+    padding: 20px;
+}
+
+.featured {
+    text-align: center;
+    background: #151c2e;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,198,255,0.4);
+}
+
+.featured img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #151c2e;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.city {
+    color: #00c6ff;
+    font-weight: bold;
+}
+
+.map {
+    margin-top: 30px;
+    text-align: center;
+}
+
+iframe {
+    width: 90%;
+    height: 300px;
+    border-radius: 10px;
+    border: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>2034 FIFA World Cup Stadiums</h1>
+</header>
+
+<div class="container">
+
+    <div class="featured">
+        <h2>King Faisal Sports City ⭐</h2>
+        <p class="city">Riyadh</p>
+        <p><strong>Capacity:</strong> 70,000</p>
+
+        <img src="stadium.png" alt="King Faisal Stadium">
+
+        <p>Futuristic falcon-inspired design with solar panels and smart cooling system.</p>
+    </div>
+
+    <div class="grid">
+        <div class="card"><h3>King Salman Stadium</h3><p class="city">Riyadh</p><p>92,000</p></div>
+        <div class="card"><h3>King Fahd Stadium</h3><p class="city">Riyadh</p><p>70,000</p></div>
+        <div class="card"><h3>Aramco Stadium</h3><p class="city">Al Khobar</p><p>46,000</p></div>
+        <div class="card"><h3>NEOM Stadium</h3><p class="city">NEOM</p><p>46,000</p></div>
+    </div>
+
+    <div class="map">
+        <h2>Location (Riyadh)</h2>
+        <iframe src="https://maps.google.com/maps?q=riyadh&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+
+</div>
+
+</body>
+</html>
